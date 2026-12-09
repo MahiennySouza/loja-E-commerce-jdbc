@@ -26,19 +26,19 @@ Aplicação web da loja E-commerce - equipamentos de informática desenvolida em
 
 *Utiliza usuário cadastrado na tabela:*
 
-E-mail: **admin@60.com**
+E-mail: **admin@60.com** <br>
 Senha: **admin123**
 
 ---
 
 🛡️**ENDPOINTS:**
 
-/login
-/produtos
-/carrinho
-/checkout
-/pedidos
-/logout
+/login  <br>
+/produtos  <br>
+/carrinho  <br>
+/checkout  <br>
+/pedidos  <br>
+/logout  <br>
 
 ---
 

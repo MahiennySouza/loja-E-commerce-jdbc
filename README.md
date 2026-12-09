@@ -1,11 +1,12 @@
 👧**ALUNA: MAHIENNY SOUZA**
 
+---
 
 📍**DESCRIÇÃO DO PROJETO:**
 
 Aplicação web da loja E-commerce - equipamentos de informática desenvolida em Java, utilizando Servlets, JSP, JDBC e Postgresql. O programa permite que o usuário faça login, visualize produtos cadastrados no banco de dados, adicione produtos no carrinho e finalize pedidos.
 
-
+---
 
 
 💡**INSTRUÇÕES PARA EXECUTAR NO CODESPACES:**
@@ -19,7 +20,7 @@ Aplicação web da loja E-commerce - equipamentos de informática desenvolida em
 7. Configure a visibilidade como Public
 8. Clique no endereço encaminhado para abrir a aplicação
 
-
+---
 
 👤**CREDÊNCIAIS DE TESTE:**
 
@@ -28,7 +29,7 @@ Aplicação web da loja E-commerce - equipamentos de informática desenvolida em
 E-mail: admin@60.com
 Senha: admin123
 
-
+---
 
 🛡️**ENDPOINTS:**
 
@@ -39,7 +40,7 @@ Senha: admin123
 /pedidos
 /logout
 
-
+---
 
 💡**INSTRUÇÕES PARA TESTAR O FECHAMENTO DOS PEDIDOS:**
 

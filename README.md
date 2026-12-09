@@ -12,12 +12,12 @@ Aplicação web da loja E-commerce - equipamentos de informática desenvolida em
 💡**INSTRUÇÕES PARA EXECUTAR NO CODESPACES:**
 
 1. Acesse o projeto no repositório do Github
-2. Clique no botão code
+2. Clique no botão **code**
 3. Selecione codespace
-4. No terminal digite: docker compose up --build
-5. Abra a aba Ports.
-6. Localize a porta 8080
-7. Configure a visibilidade como Public
+4. No terminal digite: **docker compose up --build**
+5. Abra a aba **Ports**.
+6. Localize a **porta 8080**
+7. Configure a visibilidade como **Public**
 8. Clique no endereço encaminhado para abrir a aplicação
 
 ---
@@ -26,8 +26,8 @@ Aplicação web da loja E-commerce - equipamentos de informática desenvolida em
 
 *Utiliza usuário cadastrado na tabela:*
 
-E-mail: admin@60.com
-Senha: admin123
+E-mail: **admin@60.com**
+Senha: **admin123**
 
 ---
 

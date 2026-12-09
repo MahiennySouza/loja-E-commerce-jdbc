@@ -321,6 +321,29 @@ footer {
     text-align: center;
 }
 
+.card a.btn-primario {
+    color: white;
+}
+
+.sair {
+    margin: 0;
+}
+
+.btn-sair {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: #444;
+    font-size: inherit;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.btn-sair:hover {
+    background: #edf6ed;
+}
+
 @media (max-width: 800px) {
     .topo-conteudo {
         flex-direction: column;

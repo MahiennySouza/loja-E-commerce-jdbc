@@ -1,6 +1,6 @@
 create table if not exists produto(
 
-    is serial primary key,
+    id serial primary key,
     nome varchar(120) not null,
     descricao varchar(255) not null,
     preco numeric(10,2) not null check(preco >= 0),

@@ -29,9 +29,9 @@
                     <a href="${pageContext.request.contextPath}/produtos">Produtos</a>
                     <a href="${pageContext.request.contextPath}/carrinho">Carrinho</a>
 
-                    <form action="${pageContext.request.contextPath}/logout" method="post">
-                        <button type="submit">Sair</button>
-                    </form>
+                  <form class="form-sair" action="${pageContext.request.contextPath}/logout" method="post">
+                     <button type="submit" class="btn-sair">Sair</button>
+                  </form>
                 </c:when>
                 <c:otherwise>
                     <a href="${pageContext.request.contextPath}/login">Entrar</a>

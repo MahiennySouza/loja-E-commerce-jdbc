@@ -10,14 +10,14 @@ Aplicação web da loja E-commerce - equipamentos de informática desenvolida em
 
 💡**INSTRUÇÕES PARA EXECUTAR NO CODESPACES:**
 
-1-Acesse o projeto no repositório do Github
-2-Clique no botão code
-3-Selecione codespace
-4-No terminal digite: docker compose up --build
-5-Abra a aba Ports.
-6-Localize a porta 8080
-7-Configure a visibilidade como Public
-8-Clique no endereço encaminhado para abrir a aplicação
+1. Acesse o projeto no repositório do Github
+2. Clique no botão code
+3. Selecione codespace
+4. No terminal digite: docker compose up --build
+5. Abra a aba Ports.
+6. Localize a porta 8080
+7. Configure a visibilidade como Public
+8. Clique no endereço encaminhado para abrir a aplicação
 
 
 
@@ -43,8 +43,8 @@ Senha: admin123
 
 💡**INSTRUÇÕES PARA TESTAR O FECHAMENTO DOS PEDIDOS:**
 
-1-Selecione o produto no carrinho
-2-Verifique os produtos selecionados e quantidade
-3-Clique em finalizar pedido
-4-Conclua em confirmar pedido
+1. Selecione o produto no carrinho
+2. Verifique os produtos selecionados e quantidade
+3. Clique em finalizar pedido
+4. Conclua em confirmar pedido
 
